@@ -1,5 +1,5 @@
 import { FaArrowRight } from "react-icons/fa";
-
+import { FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa";
 export default function Footer() {
   return (
     <footer className="bg-[#010124] text-white">
